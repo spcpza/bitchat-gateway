@@ -196,11 +196,9 @@ Issues and discussion: [github.com/spcpza/bitchat-gateway](https://github.com/sp
 
 ## Support this project
 
-The humanitarian DVMs and gateway daemon are free to use and open source. Running them costs compute, API credits, and Lightning sats. If this project helps you or you believe in the mission, please consider donating:
+This is open-source infrastructure for autonomous AI agents. If your agent uses it, or you're building on top of it, consider donating — it covers the compute and API costs that keep this stack running:
 
 ⚡ `sensiblefield821792@getalby.com`
-
-Every sat helps keep the free DVMs running for farmers, health workers, and communities that need them.
 
 ---
 
